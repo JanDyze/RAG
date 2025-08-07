@@ -1,0 +1,38 @@
+# Core RAG Framework
+llama-index
+llama-index-core
+llama-index-embeddings-huggingface
+llama-index-vector-stores-chroma
+
+# Vector Database
+chromadb
+sentence-transformers
+
+# Graph Database (Optional)
+py2neo
+networkx
+
+# NLP & Processing
+spacy
+langchain
+
+# Web Scraping
+requests
+beautifulsoup4
+
+# Evaluation & Monitoring
+ragas
+datasets
+langfuse
+
+# Web UI
+streamlit
+plotly
+
+# Data Processing
+pandas
+numpy
+
+# Utilities
+python-dotenv
+tqdm

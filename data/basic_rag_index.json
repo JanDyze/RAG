@@ -1,0 +1,9 @@
+{
+  "chunks": [],
+  "word_frequencies": {},
+  "stats": {
+    "total_chunks": 0,
+    "total_unique_words": 0,
+    "data_file": "data/ima_content_data.json"
+  }
+}

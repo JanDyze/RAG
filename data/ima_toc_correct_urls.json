@@ -1,0 +1,1795 @@
+{
+  "total_categories": 225,
+  "valid_categories": 225,
+  "invalid_categories": [],
+  "categories": [
+    {
+      "category_id": "9441",
+      "title": "סימולטור שכר",
+      "url": "https://www.ima.org.il/MainSiteNew/ViewCategory.aspx?CategoryId=9441",
+      "href": "../MainSiteNew/ViewCategory.aspx?CategoryId=9441",
+      "source": "main_page"
+    },
+    {
+      "category_id": "141",
+      "title": "סוגי חברות בהר\"י",
+      "url": "https://www.ima.org.il/mainsitenew/ViewCategory.aspx?CategoryId=141",
+      "href": "https://www.ima.org.il/mainsitenew/ViewCategory.aspx?CategoryId=141",
+      "source": "main_page"
+    },
+    {
+      "category_id": "17378",
+      "title": "ועדת הנחות והחזר זוגות",
+      "url": "https://www.ima.org.il/mainsitenew/ViewCategory.aspx?CategoryId=17378",
+      "href": "https://www.ima.org.il/mainsitenew/ViewCategory.aspx?CategoryId=17378",
+      "source": "main_page"
+    },
+    {
+      "category_id": "17428",
+      "title": "יום הרופא/ה",
+      "url": "https://www.ima.org.il/MainSiteNew/ViewCategory.aspx?CategoryId=17428",
+      "href": "https://www.ima.org.il/MainSiteNew/ViewCategory.aspx?CategoryId=17428",
+      "source": "main_page"
+    },
+    {
+      "category_id": "116",
+      "title": "כתבי העת של הר\"י",
+      "url": "https://www.ima.org.il/Main/ViewContent.aspx?CategoryId=116",
+      "href": "https://www.ima.org.il/Main/ViewContent.aspx?CategoryId=116",
+      "source": "main_page"
+    },
+    {
+      "category_id": "3444",
+      "title": "תקנון הר\"י",
+      "url": "https://www.ima.org.il/MainSiteNew/ViewCategory.aspx?CategoryId=3444",
+      "href": "https://www.ima.org.il/MainSiteNew/ViewCategory.aspx?CategoryId=3444",
+      "source": "main_page"
+    },
+    {
+      "category_id": "139",
+      "title": "תולדות הארגון",
+      "url": "https://www.ima.org.il/MainSiteNew/ViewCategory.aspx?CategoryId=139",
+      "href": "https://www.ima.org.il/MainSiteNew/ViewCategory.aspx?CategoryId=139",
+      "source": "main_page"
+    },
+    {
+      "category_id": "5068",
+      "title": "1.  תקופת ההסכם",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5068",
+      "href": "Default.aspx?CategoryId=5068",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5068"
+    },
+    {
+      "category_id": "5069",
+      "title": "2. תחולה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5069",
+      "href": "Default.aspx?CategoryId=5069",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5069"
+    },
+    {
+      "category_id": "5070",
+      "title": "3. טבלאות שכר משולב",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5070",
+      "href": "Default.aspx?CategoryId=5070",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5070"
+    },
+    {
+      "category_id": "5071",
+      "title": "4.   יישום תוספות הניתנות במגזר הציבורי",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5071",
+      "href": "Default.aspx?CategoryId=5071",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5071"
+    },
+    {
+      "category_id": "5072",
+      "title": "5. \tעדכון השכר",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5072",
+      "href": "Default.aspx?CategoryId=5072",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5072"
+    },
+    {
+      "category_id": "5073",
+      "title": "6.    מנגנון בדיקת השכר",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5073",
+      "href": "Default.aspx?CategoryId=5073",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5073"
+    },
+    {
+      "category_id": "5074",
+      "title": "7.   עלות הסכם 13.7.00",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5074",
+      "href": "Default.aspx?CategoryId=5074",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5074"
+    },
+    {
+      "category_id": "5075",
+      "title": "8.   תוספת ותק",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5075",
+      "href": "Default.aspx?CategoryId=5075",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5075"
+    },
+    {
+      "category_id": "5076",
+      "title": "9.   \tתוספת מקצועות מיוחדים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5076",
+      "href": "Default.aspx?CategoryId=5076",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5076"
+    },
+    {
+      "category_id": "5077",
+      "title": "10. תוספת בריאות הציבור",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5077",
+      "href": "Default.aspx?CategoryId=5077",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5077"
+    },
+    {
+      "category_id": "5078",
+      "title": "11.\tתוספת 42% (תכ\"ז/תוספת רופאים/מינהל מרפאה)",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5078",
+      "href": "Default.aspx?CategoryId=5078",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5078"
+    },
+    {
+      "category_id": "5079",
+      "title": "12.\tתוספת 15% - רופאי בריאות הציבור (אי שינוי נורמות)",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5079",
+      "href": "Default.aspx?CategoryId=5079",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5079"
+    },
+    {
+      "category_id": "5080",
+      "title": "13. \tתוספת גמול ייעוץ",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5080",
+      "href": "Default.aspx?CategoryId=5080",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5080"
+    },
+    {
+      "category_id": "5081",
+      "title": "14. תוספת תפוקה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5081",
+      "href": "Default.aspx?CategoryId=5081",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5081"
+    },
+    {
+      "category_id": "5082",
+      "title": "15. הכרה בתוספת רופאים (תכ\"ז 42%), בתוספת 15% (בריאות הציבור), בתוספת גמול יעוץ ובתוספת תפוקה כתוספות קבועות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5082",
+      "href": "Default.aspx?CategoryId=5082",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5082"
+    },
+    {
+      "category_id": "5083",
+      "title": "16. תוספת שילוב לרופא משולב",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5083",
+      "href": "Default.aspx?CategoryId=5083",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5083"
+    },
+    {
+      "category_id": "5084",
+      "title": "17. ייעוץ בין יחידתי",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5084",
+      "href": "Default.aspx?CategoryId=5084",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5084"
+    },
+    {
+      "category_id": "5085",
+      "title": "18.\tתוספת פריפריה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5085",
+      "href": "Default.aspx?CategoryId=5085",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5085"
+    },
+    {
+      "category_id": "5086",
+      "title": "19. תוספת פריפריה א'",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5086",
+      "href": "Default.aspx?CategoryId=5086",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5086"
+    },
+    {
+      "category_id": "5087",
+      "title": "20. בית חולים יוספטל",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5087",
+      "href": "Default.aspx?CategoryId=5087",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5087"
+    },
+    {
+      "category_id": "5088",
+      "title": "21. תוספת למקבלי תוספת פריפריה א'",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5088",
+      "href": "Default.aspx?CategoryId=5088",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5088"
+    },
+    {
+      "category_id": "5089",
+      "title": "22. תוספת מתמחה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5089",
+      "href": "Default.aspx?CategoryId=5089",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5089"
+    },
+    {
+      "category_id": "5090",
+      "title": "23. תוספת שקלית",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5090",
+      "href": "Default.aspx?CategoryId=5090",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5090"
+    },
+    {
+      "category_id": "5091",
+      "title": "24. מענק חד-פעמי",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5091",
+      "href": "Default.aspx?CategoryId=5091",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5091"
+    },
+    {
+      "category_id": "5092",
+      "title": "25.מענק יובל",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5092",
+      "href": "Default.aspx?CategoryId=5092",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5092"
+    },
+    {
+      "category_id": "5093",
+      "title": "26. תוספת ניהול",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5093",
+      "href": "Default.aspx?CategoryId=5093",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5093"
+    },
+    {
+      "category_id": "5095",
+      "title": "26א    תוספות שכר – פסק הבוררות מיום 26.11.2008",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5095",
+      "href": "Default.aspx?CategoryId=5095",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5095"
+    },
+    {
+      "category_id": "5096",
+      "title": "26ב תוספת שכר למקצועות במצוקה אקוטית",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5096",
+      "href": "Default.aspx?CategoryId=5096",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5096"
+    },
+    {
+      "category_id": "5094",
+      "title": "27.\tתנאי שכר ועבודת מנהלי מעבדות שמלאו תפקיד זה ביום 1.3.91",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5094",
+      "href": "Default.aspx?CategoryId=5094",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5094"
+    },
+    {
+      "category_id": "5097",
+      "title": "28. תוספות שכר - בית חולים ביקור חולים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5097",
+      "href": "Default.aspx?CategoryId=5097",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5097"
+    },
+    {
+      "category_id": "5098",
+      "title": "29. החזר הוצאות: מכסות שיחות טלפון",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5098",
+      "href": "Default.aspx?CategoryId=5098",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5098"
+    },
+    {
+      "category_id": "5099",
+      "title": "30. החזר הוצאות: רכב",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5099",
+      "href": "Default.aspx?CategoryId=5099",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5099"
+    },
+    {
+      "category_id": "5100",
+      "title": "31.\tהחזר הוצאות: תוספת מעונות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5100",
+      "href": "Default.aspx?CategoryId=5100",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5100"
+    },
+    {
+      "category_id": "5101",
+      "title": "32.\tקיזוז 5% מהשכר בגין פרקטיקה פרטית - עובדי מדינה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5101",
+      "href": "Default.aspx?CategoryId=5101",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5101"
+    },
+    {
+      "category_id": "5102",
+      "title": "33.\tתשלום חליפי לתכ\"ז לרופאי בתי חולים ממשלתיים ועירוניים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5102",
+      "href": "Default.aspx?CategoryId=5102",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5102"
+    },
+    {
+      "category_id": "5103",
+      "title": "34.\tשירותי בריאות כללית: תשלום לרופאי בתי חולים בעת מחלה ממושכת ולרופאות בחודשי הריון אחרונים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5103",
+      "href": "Default.aspx?CategoryId=5103",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5103"
+    },
+    {
+      "category_id": "5104",
+      "title": "35.\tשילוב וביטול תוספות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5104",
+      "href": "Default.aspx?CategoryId=5104",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5104"
+    },
+    {
+      "category_id": "5105",
+      "title": "36.\tהסכמי הבראה – הפחתת שכר",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5105",
+      "href": "Default.aspx?CategoryId=5105",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5105"
+    },
+    {
+      "category_id": "5106",
+      "title": "37. תורנויות – עקרונות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5106",
+      "href": "Default.aspx?CategoryId=5106",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5106"
+    },
+    {
+      "category_id": "5107",
+      "title": "38. תנאי שירות בתורנות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5107",
+      "href": "Default.aspx?CategoryId=5107",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5107"
+    },
+    {
+      "category_id": "5108",
+      "title": "39. תורנויות חובה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5108",
+      "href": "Default.aspx?CategoryId=5108",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5108"
+    },
+    {
+      "category_id": "5109",
+      "title": "40. תורנויות - מכסות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5109",
+      "href": "Default.aspx?CategoryId=5109",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5109"
+    },
+    {
+      "category_id": "5110",
+      "title": "41. חלוקת התורנויות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5110",
+      "href": "Default.aspx?CategoryId=5110",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5110"
+    },
+    {
+      "category_id": "5111",
+      "title": "42. תורנויות – תמורה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5111",
+      "href": "Default.aspx?CategoryId=5111",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5111"
+    },
+    {
+      "category_id": "5112",
+      "title": "43. תורני חוץ",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5112",
+      "href": "Default.aspx?CategoryId=5112",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5112"
+    },
+    {
+      "category_id": "5113",
+      "title": "44. תורנויות סטז'רים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5113",
+      "href": "Default.aspx?CategoryId=5113",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5113"
+    },
+    {
+      "category_id": "5114",
+      "title": "45. העסקת רופאים לאחר תורנות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5114",
+      "href": "Default.aspx?CategoryId=5114",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5114"
+    },
+    {
+      "category_id": "5115",
+      "title": "46. כוננויות – עקרונות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5115",
+      "href": "Default.aspx?CategoryId=5115",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5115"
+    },
+    {
+      "category_id": "5116",
+      "title": "47.\tכוננויות - מכסות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5116",
+      "href": "Default.aspx?CategoryId=5116",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5116"
+    },
+    {
+      "category_id": "5117",
+      "title": "48. חלוקת הכוננויות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5117",
+      "href": "Default.aspx?CategoryId=5117",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5117"
+    },
+    {
+      "category_id": "5118",
+      "title": "49. \tכוננויות – תשלום",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5118",
+      "href": "Default.aspx?CategoryId=5118",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5118"
+    },
+    {
+      "category_id": "5119",
+      "title": "50. תורנויות וכוננויות מתוכננות אינן חלק מהמשכורת",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5119",
+      "href": "Default.aspx?CategoryId=5119",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5119"
+    },
+    {
+      "category_id": "5120",
+      "title": "51. כוננויות למנהלים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5120",
+      "href": "Default.aspx?CategoryId=5120",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5120"
+    },
+    {
+      "category_id": "5121",
+      "title": "52. כוננויות רופאי מינהל",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5121",
+      "href": "Default.aspx?CategoryId=5121",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5121"
+    },
+    {
+      "category_id": "5122",
+      "title": "53. חישוב ערך יום עבודה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5122",
+      "href": "Default.aspx?CategoryId=5122",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5122"
+    },
+    {
+      "category_id": "5123",
+      "title": "54. מכפיל לצורך חישוב עבודה נוספת",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5123",
+      "href": "Default.aspx?CategoryId=5123",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5123"
+    },
+    {
+      "category_id": "5124",
+      "title": "55. בקרה ביצוע הסכם תורנויות וכוננויות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5124",
+      "href": "Default.aspx?CategoryId=5124",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5124"
+    },
+    {
+      "category_id": "5125",
+      "title": "56. \tתשלום עבור ביצוע הפלות בבתי חולים ממשלתיים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5125",
+      "href": "Default.aspx?CategoryId=5125",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5125"
+    },
+    {
+      "category_id": "5126",
+      "title": "57.\tדרגות הרופאים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5126",
+      "href": "Default.aspx?CategoryId=5126",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5126"
+    },
+    {
+      "category_id": "5127",
+      "title": "58.\tתפקוד הרופאים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5127",
+      "href": "Default.aspx?CategoryId=5127",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5127"
+    },
+    {
+      "category_id": "5128",
+      "title": "59.\tתפקוד הרופאים  - כללים מיוחדים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5128",
+      "href": "Default.aspx?CategoryId=5128",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5128"
+    },
+    {
+      "category_id": "5129",
+      "title": "60.\tמנוי כרופא ראשי קבוע",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5129",
+      "href": "Default.aspx?CategoryId=5129",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5129"
+    },
+    {
+      "category_id": "5130",
+      "title": "61.\tותק לצורך קביעת דרגה לעובד העובר ממוסד ציבורי אחד לשני",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5130",
+      "href": "Default.aspx?CategoryId=5130",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5130"
+    },
+    {
+      "category_id": "5131",
+      "title": "62.\tקביעת דרגה במעבר לתפקיד בדרגה נמוכה יותר – שירותי בריאות כללית",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5131",
+      "href": "Default.aspx?CategoryId=5131",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5131"
+    },
+    {
+      "category_id": "5132",
+      "title": "63. מינויים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5132",
+      "href": "Default.aspx?CategoryId=5132",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5132"
+    },
+    {
+      "category_id": "5133",
+      "title": "64.\tהקמת מבנה חטיבתי בבתי החולים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5133",
+      "href": "Default.aspx?CategoryId=5133",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5133"
+    },
+    {
+      "category_id": "5134",
+      "title": "65. רוטציה בתפקידי ניהול",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5134",
+      "href": "Default.aspx?CategoryId=5134",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5134"
+    },
+    {
+      "category_id": "5135",
+      "title": "66. התמחות רופאים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5135",
+      "href": "Default.aspx?CategoryId=5135",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5135"
+    },
+    {
+      "category_id": "5136",
+      "title": "67. רופא מומחה בהתמחות שניה לרבות התמחות על",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5136",
+      "href": "Default.aspx?CategoryId=5136",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5136"
+    },
+    {
+      "category_id": "5137",
+      "title": "68. חופשת לימודים למתמחים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5137",
+      "href": "Default.aspx?CategoryId=5137",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5137"
+    },
+    {
+      "category_id": "5138",
+      "title": "69. התמחות - הוראות מיוחדות על פי המוסדות הרפואיים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5138",
+      "href": "Default.aspx?CategoryId=5138",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5138"
+    },
+    {
+      "category_id": "5139",
+      "title": "70. זמני עבודה בבתי חולים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5139",
+      "href": "Default.aspx?CategoryId=5139",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5139"
+    },
+    {
+      "category_id": "5140",
+      "title": "71. דיווח נוכחות בעבודה - רופאי בתי חולים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5140",
+      "href": "Default.aspx?CategoryId=5140",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5140"
+    },
+    {
+      "category_id": "5141",
+      "title": "72.\tשבוע עבודה מקוצר",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5141",
+      "href": "Default.aspx?CategoryId=5141",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5141"
+    },
+    {
+      "category_id": "5142",
+      "title": "73. קיצור יום עבודה - רופאה אם",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5142",
+      "href": "Default.aspx?CategoryId=5142",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5142"
+    },
+    {
+      "category_id": "5143",
+      "title": "74. רופאי מרפאות בשירות המדינה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5143",
+      "href": "Default.aspx?CategoryId=5143",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5143"
+    },
+    {
+      "category_id": "5144",
+      "title": "75. חופשה שנתית במקרים מיוחדים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5144",
+      "href": "Default.aspx?CategoryId=5144",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5144"
+    },
+    {
+      "category_id": "5145",
+      "title": "76.\tאי ניצול חופשה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5145",
+      "href": "Default.aspx?CategoryId=5145",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5145"
+    },
+    {
+      "category_id": "5146",
+      "title": "77. פיצוי עבור חופשת מחלה שלא נוצלה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5146",
+      "href": "Default.aspx?CategoryId=5146",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5146"
+    },
+    {
+      "category_id": "5147",
+      "title": "78. ימי הבראה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5147",
+      "href": "Default.aspx?CategoryId=5147",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5147"
+    },
+    {
+      "category_id": "5148",
+      "title": "79. השתלמות וחופשת השתלמות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5148",
+      "href": "Default.aspx?CategoryId=5148",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5148"
+    },
+    {
+      "category_id": "5149",
+      "title": "80. קרן השתלמות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5149",
+      "href": "Default.aspx?CategoryId=5149",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5149"
+    },
+    {
+      "category_id": "5150",
+      "title": "81.\tלימודי המשך ברפואה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5150",
+      "href": "Default.aspx?CategoryId=5150",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5150"
+    },
+    {
+      "category_id": "5151",
+      "title": "82. ביטוח סיכונים מקצועיים - כללי",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5151",
+      "href": "Default.aspx?CategoryId=5151",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5151"
+    },
+    {
+      "category_id": "5152",
+      "title": "83. ביטוח סיכונים מקצועיים לרופאי המדינה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5152",
+      "href": "Default.aspx?CategoryId=5152",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5152"
+    },
+    {
+      "category_id": "5153",
+      "title": "84. ביטוח סיכונים מקצועיים לרופא קופת חולים (כללית)",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5153",
+      "href": "Default.aspx?CategoryId=5153",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5153"
+    },
+    {
+      "category_id": "5154",
+      "title": "85. ביטוח סיכונים מקצועיים, הסתדרות מדיצינית הדסה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5154",
+      "href": "Default.aspx?CategoryId=5154",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5154"
+    },
+    {
+      "category_id": "5155",
+      "title": "86. ביטוח סיכונים מקצועיים – בי\"ח שערי צדק",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5155",
+      "href": "Default.aspx?CategoryId=5155",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5155"
+    },
+    {
+      "category_id": "5156",
+      "title": "87. ביטוח סיכונים מקצועיים – בי\"ח ביקור חולים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5156",
+      "href": "Default.aspx?CategoryId=5156",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5156"
+    },
+    {
+      "category_id": "5157",
+      "title": "88. ביטוח סיכונים מקצועיים – קופת חולים לאומית",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5157",
+      "href": "Default.aspx?CategoryId=5157",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5157"
+    },
+    {
+      "category_id": "5158",
+      "title": "89. \tשיטת חישוב עדכון תקני הרופאים – פסיקת הבורר גולדברג",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5158",
+      "href": "Default.aspx?CategoryId=5158",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5158"
+    },
+    {
+      "category_id": "5159",
+      "title": "90. תקנים בבתי החולים הכלליים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5159",
+      "href": "Default.aspx?CategoryId=5159",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5159"
+    },
+    {
+      "category_id": "5161",
+      "title": "91. הרכב תקנים למחלקות בבתי חולים פסיכיאטריים [1]",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5161",
+      "href": "Default.aspx?CategoryId=5161",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5161"
+    },
+    {
+      "category_id": "5162",
+      "title": "92.  הרכב תקנים למחלקות בבתי חולים לשהות ממושכת (גריאטריה) [1]",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5162",
+      "href": "Default.aspx?CategoryId=5162",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5162"
+    },
+    {
+      "category_id": "5163",
+      "title": "93. הרכב תקנים לחדרי מיון",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5163",
+      "href": "Default.aspx?CategoryId=5163",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5163"
+    },
+    {
+      "category_id": "5164",
+      "title": "94. הרכב תקנים ביחידות לטיפול נמרץ",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5164",
+      "href": "Default.aspx?CategoryId=5164",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5164"
+    },
+    {
+      "category_id": "5165",
+      "title": "95. הרכב התקנים לחדרי לידה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5165",
+      "href": "Default.aspx?CategoryId=5165",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5165"
+    },
+    {
+      "category_id": "5166",
+      "title": "96. הרכב תקנים ליחידות עם מיטות לאשפוז יום",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5166",
+      "href": "Default.aspx?CategoryId=5166",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5166"
+    },
+    {
+      "category_id": "5167",
+      "title": "97. הרכב תקני רופאים בבית חולים לוינשטיין (שיקום - קופת חולים)[1]",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5167",
+      "href": "Default.aspx?CategoryId=5167",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5167"
+    },
+    {
+      "category_id": "5168",
+      "title": "98. תקנים במחלקת ילודים בבתי חולים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5168",
+      "href": "Default.aspx?CategoryId=5168",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5168"
+    },
+    {
+      "category_id": "5169",
+      "title": "99. תוספת תקני מתמחים בגין תוספת לימודים לפני בחינת התמחות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5169",
+      "href": "Default.aspx?CategoryId=5169",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5169"
+    },
+    {
+      "category_id": "5170",
+      "title": "100.\tבית חולים ביקור חולים - תקינה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5170",
+      "href": "Default.aspx?CategoryId=5170",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5170"
+    },
+    {
+      "category_id": "5171",
+      "title": "101.  שירותי עזר למחלקות בבתי חולים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5171",
+      "href": "Default.aspx?CategoryId=5171",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5171"
+    },
+    {
+      "category_id": "5172",
+      "title": "110. חלות חוקת העבודה לעובדי מוסדות ההסתדרות החדשה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5172",
+      "href": "Default.aspx?CategoryId=5172",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5172"
+    },
+    {
+      "category_id": "5173",
+      "title": "111. עדכון השכר",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5173",
+      "href": "Default.aspx?CategoryId=5173",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5173"
+    },
+    {
+      "category_id": "5174",
+      "title": "112.\tפיצוי עבור עבודה מפוצלת - לרופאי מרפאות [1]",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5174",
+      "href": "Default.aspx?CategoryId=5174",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5174"
+    },
+    {
+      "category_id": "5177",
+      "title": "113.\tתורנויות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5177",
+      "href": "Default.aspx?CategoryId=5177",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5177"
+    },
+    {
+      "category_id": "5178",
+      "title": "114.\tרפואה ראשונית – מכסת מטופלים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5178",
+      "href": "Default.aspx?CategoryId=5178",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5178"
+    },
+    {
+      "category_id": "5179",
+      "title": "115.\tתוספת גריאטרית לרופאי הקהילה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5179",
+      "href": "Default.aspx?CategoryId=5179",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5179"
+    },
+    {
+      "category_id": "5180",
+      "title": "116. תוספת עבור נפשות נוספות מעל לנורמה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5180",
+      "href": "Default.aspx?CategoryId=5180",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5180"
+    },
+    {
+      "category_id": "5181",
+      "title": "117.\tתמורה בעבור נפשות נוספות לרופאים המצטרפים להסכם הקהילה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5181",
+      "href": "Default.aspx?CategoryId=5181",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5181"
+    },
+    {
+      "category_id": "5182",
+      "title": "118. החלפת רופא נעדר (פתקי עמית) - רפואה ראשונית",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5182",
+      "href": "Default.aspx?CategoryId=5182",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5182"
+    },
+    {
+      "category_id": "5183",
+      "title": "119.  ביקורי בית",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5183",
+      "href": "Default.aspx?CategoryId=5183",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5183"
+    },
+    {
+      "category_id": "5184",
+      "title": "120.\tמיעוד",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5184",
+      "href": "Default.aspx?CategoryId=5184",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5184"
+    },
+    {
+      "category_id": "5185",
+      "title": "121.\tתפקידי ניהול במרפאה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5185",
+      "href": "Default.aspx?CategoryId=5185",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5185"
+    },
+    {
+      "category_id": "5186",
+      "title": "122. רופא נלווה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5186",
+      "href": "Default.aspx?CategoryId=5186",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5186"
+    },
+    {
+      "category_id": "5187",
+      "title": "123. רופאי כפר",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5187",
+      "href": "Default.aspx?CategoryId=5187",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5187"
+    },
+    {
+      "category_id": "5188",
+      "title": "124.\tתוספת שכר לרופאים רנטגנולוגים בחטיבת הקהילה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5188",
+      "href": "Default.aspx?CategoryId=5188",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5188"
+    },
+    {
+      "category_id": "5189",
+      "title": "125. שעות העבודה במרפאות קופ\"ח",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5189",
+      "href": "Default.aspx?CategoryId=5189",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5189"
+    },
+    {
+      "category_id": "5190",
+      "title": "126. השירות למבוטחים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5190",
+      "href": "Default.aspx?CategoryId=5190",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5190"
+    },
+    {
+      "category_id": "5191",
+      "title": "127.\tתנאים מיוחדים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5191",
+      "href": "Default.aspx?CategoryId=5191",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5191"
+    },
+    {
+      "category_id": "5192",
+      "title": "128א'\tרופאים מחליפים קבועים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5192",
+      "href": "Default.aspx?CategoryId=5192",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5192"
+    },
+    {
+      "category_id": "5193",
+      "title": "128ב'\tהסכם רופאים מחליפים זמניים (\"הסכם כ\"א קנוי\")",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5193",
+      "href": "Default.aspx?CategoryId=5193",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5193"
+    },
+    {
+      "category_id": "5195",
+      "title": "128ג' הסכם שינויים ארגוניים ומבניים במרכז לבריאות הנפש טלביה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5195",
+      "href": "Default.aspx?CategoryId=5195",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5195"
+    },
+    {
+      "category_id": "5196",
+      "title": "128ד' הסכם קיבוצי בית חולים \"גולדה-השרון\" בדבר שינוי יעודו של בית החולים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5196",
+      "href": "Default.aspx?CategoryId=5196",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5196"
+    },
+    {
+      "category_id": "5197",
+      "title": "128ד הפעלת מרמי\"ם",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5197",
+      "href": "Default.aspx?CategoryId=5197",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5197"
+    },
+    {
+      "category_id": "5194",
+      "title": "128ג'. הסכמי השאלה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5194",
+      "href": "Default.aspx?CategoryId=5194",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5194"
+    },
+    {
+      "category_id": "18623",
+      "title": "129. הסכם קיבוצי בנושא רפואה יועצת בחטיבת הקהילה מיום 1.3.12",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=18623",
+      "href": "Default.aspx?CategoryId=18623",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=18623"
+    },
+    {
+      "category_id": "18624",
+      "title": "130. הסכם קיבוצי בנושא רפואה ראשונית בחטיבת הקהילה מיום 1.3.2012",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=18624",
+      "href": "Default.aspx?CategoryId=18624",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=18624"
+    },
+    {
+      "category_id": "18625",
+      "title": "131. הסכם ניידות רכב מיום 3.7.2014",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=18625",
+      "href": "Default.aspx?CategoryId=18625",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=18625"
+    },
+    {
+      "category_id": "18626",
+      "title": "132. הסכם קיבוצי לרופאי הכפר מיום 3.7.2014",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=18626",
+      "href": "Default.aspx?CategoryId=18626",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=18626"
+    },
+    {
+      "category_id": "8806",
+      "title": "133. מסקנות ועדת אופק מקצועי ברפואת הקהילה שהוקמה מכוח סעיף 105 להסכם קיבוצי מיום 25.8.2011",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=8806",
+      "href": "Default.aspx?CategoryId=8806",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=8806"
+    },
+    {
+      "category_id": "8804",
+      "title": "134. הסכם בנושא דיווח על נוכחות בעבודה באמצעים טכנולוגיים בשירותי בריאות כללית 2012",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=8804",
+      "href": "Default.aspx?CategoryId=8804",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=8804"
+    },
+    {
+      "category_id": "8800",
+      "title": "135. הסכם מתקן להסכם השלמה חתום 2014",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=8800",
+      "href": "Default.aspx?CategoryId=8800",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=8800"
+    },
+    {
+      "category_id": "8801",
+      "title": "136. נספח תיקון 2 להסכם הקיבוצי מיום 25.8.2011 ולהסכמים קיבוציים מיום 1.3.2012 ו-3.7.2014",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=8801",
+      "href": "Default.aspx?CategoryId=8801",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=8801"
+    },
+    {
+      "category_id": "8809",
+      "title": "137. הסכם מנהלי מינהלות 2015",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=8809",
+      "href": "Default.aspx?CategoryId=8809",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=8809"
+    },
+    {
+      "category_id": "13912",
+      "title": "138. הסכם הבראה שירותי בריאות כללית מיום 19.4.2015",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=13912",
+      "href": "Default.aspx?CategoryId=13912",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=13912"
+    },
+    {
+      "category_id": "5377",
+      "title": "תנאי עבודה רופאי קופת חולים לאומית - סעיף 129",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5377",
+      "href": "Default.aspx?CategoryId=5377",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5377"
+    },
+    {
+      "category_id": "8812",
+      "title": "לאומית - הסכם קיבוצי מיום 11.9.2006",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=8812",
+      "href": "Default.aspx?CategoryId=8812",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=8812"
+    },
+    {
+      "category_id": "8811",
+      "title": "לאומית - הסכם קיבוצי מיום 1.8.2013",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=8811",
+      "href": "Default.aspx?CategoryId=8811",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=8811"
+    },
+    {
+      "category_id": "8034",
+      "title": "הסכם לביטוח אחריות מקצועית לאומית 2013",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=8034",
+      "href": "Default.aspx?CategoryId=8034",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=8034"
+    },
+    {
+      "category_id": "8900",
+      "title": "כתב הצטרפות של לאומית מיום 5.11.15 בנושא הגדלת הפקדות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=8900",
+      "href": "Default.aspx?CategoryId=8900",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=8900"
+    },
+    {
+      "category_id": "5372",
+      "title": "בית חולים שערי צדק - סעיף 130",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5372",
+      "href": "Default.aspx?CategoryId=5372",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5372"
+    },
+    {
+      "category_id": "5373",
+      "title": "בית חולים ביקור חולים - סעיף 131",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5373",
+      "href": "Default.aspx?CategoryId=5373",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5373"
+    },
+    {
+      "category_id": "5374",
+      "title": "שר\"פ בירושלים - סעיף 132",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5374",
+      "href": "Default.aspx?CategoryId=5374",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5374"
+    },
+    {
+      "category_id": "5376",
+      "title": "הרופאים בתחנות לאם ולילד, רופאי ריאה ורופא פסיכיאטריה - סעיף 133",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5376",
+      "href": "Default.aspx?CategoryId=5376",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5376"
+    },
+    {
+      "category_id": "5198",
+      "title": "134. ועדת מעקב",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5198",
+      "href": "Default.aspx?CategoryId=5198",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5198"
+    },
+    {
+      "category_id": "5199",
+      "title": "135.\tדמי טיפול מקצועי-ארגוני קופת חולים לאומית",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5199",
+      "href": "Default.aspx?CategoryId=5199",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5199"
+    },
+    {
+      "category_id": "5200",
+      "title": "135.\t מיסי חבר להר\"י, בי\"ח שערי צדק",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5200",
+      "href": "Default.aspx?CategoryId=5200",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5200"
+    },
+    {
+      "category_id": "5201",
+      "title": "136. דמי חבר להר\"י – בי\"ח ביקור חולים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5201",
+      "href": "Default.aspx?CategoryId=5201",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5201"
+    },
+    {
+      "category_id": "5202",
+      "title": "137. מס להסתדרות הרפואית – רופאי שיל\"ה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5202",
+      "href": "Default.aspx?CategoryId=5202",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5202"
+    },
+    {
+      "category_id": "5203",
+      "title": "138.\t מיסי חבר ודמי ועד - רופאי הסגל האקדמי הדסה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5203",
+      "href": "Default.aspx?CategoryId=5203",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5203"
+    },
+    {
+      "category_id": "5204",
+      "title": "139.\tדמי טיפול מקצועי-ארגוני",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5204",
+      "href": "Default.aspx?CategoryId=5204",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5204"
+    },
+    {
+      "category_id": "5205",
+      "title": "140. ועדת מעקב",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5205",
+      "href": "Default.aspx?CategoryId=5205",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5205"
+    },
+    {
+      "category_id": "5206",
+      "title": "141.  ועדות פריטטיות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5206",
+      "href": "Default.aspx?CategoryId=5206",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5206"
+    },
+    {
+      "category_id": "5207",
+      "title": "142. ויתור מוחלט על שביתה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5207",
+      "href": "Default.aspx?CategoryId=5207",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5207"
+    },
+    {
+      "category_id": "5208",
+      "title": "143. יישוב חילוקי דעות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5208",
+      "href": "Default.aspx?CategoryId=5208",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5208"
+    },
+    {
+      "category_id": "5209",
+      "title": "144.  מיצוי תביעות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5209",
+      "href": "Default.aspx?CategoryId=5209",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5209"
+    },
+    {
+      "category_id": "5210",
+      "title": "145. תנאים שנקבעו בעבר",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5210",
+      "href": "Default.aspx?CategoryId=5210",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5210"
+    },
+    {
+      "category_id": "5211",
+      "title": "146. סכסוכי עבודה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5211",
+      "href": "Default.aspx?CategoryId=5211",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5211"
+    },
+    {
+      "category_id": "5212",
+      "title": "147. יישוב חילוקי דעות ובוררות  - קופת חולים לאומית",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5212",
+      "href": "Default.aspx?CategoryId=5212",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5212"
+    },
+    {
+      "category_id": "5213",
+      "title": "148. חילוקי דעות בית חולים שערי צדק",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5213",
+      "href": "Default.aspx?CategoryId=5213",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5213"
+    },
+    {
+      "category_id": "5214",
+      "title": "149. חילוקי דעות בית חולים ביקור חולים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5214",
+      "href": "Default.aspx?CategoryId=5214",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5214"
+    },
+    {
+      "category_id": "5216",
+      "title": "160. הסכם הבוררות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5216",
+      "href": "Default.aspx?CategoryId=5216",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5216"
+    },
+    {
+      "category_id": "5217",
+      "title": "161. נספח להסכם קיבוצי (בוררות), בכפוף לסעיף 7.3.4 שלו",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5217",
+      "href": "Default.aspx?CategoryId=5217",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5217"
+    },
+    {
+      "category_id": "5218",
+      "title": "162. הליכי בוררות עם הר\"י – שירותי בריאות כללית",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5218",
+      "href": "Default.aspx?CategoryId=5218",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5218"
+    },
+    {
+      "category_id": "5219",
+      "title": "163. הליכי בוררות בין הר\"י וקופת חולם לאומית",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5219",
+      "href": "Default.aspx?CategoryId=5219",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5219"
+    },
+    {
+      "category_id": "5220",
+      "title": "164. הליכי בוררות בין הר\"י –  בי\"ח ביקור חולים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5220",
+      "href": "Default.aspx?CategoryId=5220",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5220"
+    },
+    {
+      "category_id": "5223",
+      "title": "165. הוועדה לבחינת הרפואה הציבורית ומעמד הרופא בה - הצעת המגשרים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5223",
+      "href": "Default.aspx?CategoryId=5223",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5223"
+    },
+    {
+      "category_id": "5240",
+      "title": "170. קרן \"אסיף\" לארגון רופאי המדינה וקרן \"בר\" לארגון רופאי קופ\"ח",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5240",
+      "href": "Default.aspx?CategoryId=5240",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5240"
+    },
+    {
+      "category_id": "5241",
+      "title": "171.\tהסכם בדבר פיצול ההפרשות לקופות גמל – רופאי המדינה ורשויות מקומיות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5241",
+      "href": "Default.aspx?CategoryId=5241",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5241"
+    },
+    {
+      "category_id": "5242",
+      "title": "172. הפרשה עד לתקרה המזכה ומעבר לתקרה המזכה - שירותי בריאות כללית",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5242",
+      "href": "Default.aspx?CategoryId=5242",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5242"
+    },
+    {
+      "category_id": "5243",
+      "title": "173. הפרשות לקרן אסיף – רופאי משהב\"ט",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5243",
+      "href": "Default.aspx?CategoryId=5243",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5243"
+    },
+    {
+      "category_id": "5244",
+      "title": "174.  פנסיה לרופאי המדינה ורשויות מקומיות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5244",
+      "href": "Default.aspx?CategoryId=5244",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5244"
+    },
+    {
+      "category_id": "5369",
+      "title": "175.1 הסכמי המעבר מפנסיה תקציבית לצוברת - החלטת ועדת מעקב בדבר דחיית מועד המעבר מפנסיה תקציבית לצוברת",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5369",
+      "href": "Default.aspx?CategoryId=5369",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5369"
+    },
+    {
+      "category_id": "5370",
+      "title": "175.2 הסכמי המעבר מפנסיה תקציבית לצוברת - המעבר מפנסיה תקציבית לצוברת – הסכם קיבוצי מים 2.3.2006",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5370",
+      "href": "Default.aspx?CategoryId=5370",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5370"
+    },
+    {
+      "category_id": "5246",
+      "title": "176.\tהרחבת השכר הפנסיוני לרופאים המבוטחים בפנסיה צוברת",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5246",
+      "href": "Default.aspx?CategoryId=5246",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5246"
+    },
+    {
+      "category_id": "5247",
+      "title": "177.  מסלול חלופי להרחבת המשכורת הקובעת לפנסיה – רופאי שירותי בריאות כללית, מכוח סעיף 10.7 להסכם 13.7.00",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5247",
+      "href": "Default.aspx?CategoryId=5247",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5247"
+    },
+    {
+      "category_id": "5248",
+      "title": "178.  קרן פנסיה חלופית לרופאי כללית*",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5248",
+      "href": "Default.aspx?CategoryId=5248",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5248"
+    },
+    {
+      "category_id": "5249",
+      "title": "179.\tהפרשות גמל/פנסיה לגבי רופאים בהדסה*",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5249",
+      "href": "Default.aspx?CategoryId=5249",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5249"
+    },
+    {
+      "category_id": "5250",
+      "title": "180. הסכם הפנסיה של רופאי בית החולים שערי צדק",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5250",
+      "href": "Default.aspx?CategoryId=5250",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5250"
+    },
+    {
+      "category_id": "5251",
+      "title": "181. הסכם הפנסיה לרופאי קופ\"ח לאומית",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5251",
+      "href": "Default.aspx?CategoryId=5251",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5251"
+    },
+    {
+      "category_id": "5252",
+      "title": "182. פנסיה בית חולים ביקור חולים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5252",
+      "href": "Default.aspx?CategoryId=5252",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5252"
+    },
+    {
+      "category_id": "5253",
+      "title": "183. קרן א'*",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5253",
+      "href": "Default.aspx?CategoryId=5253",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5253"
+    },
+    {
+      "category_id": "5254",
+      "title": "190. הסכמי הסגל האקדמי",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5254",
+      "href": "Default.aspx?CategoryId=5254",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5254"
+    },
+    {
+      "category_id": "5255",
+      "title": "191. הסכם התכ\"ז",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5255",
+      "href": "Default.aspx?CategoryId=5255",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5255"
+    },
+    {
+      "category_id": "5256",
+      "title": "1.  עדכון תעריפים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5256",
+      "href": "Default.aspx?CategoryId=5256",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5256"
+    },
+    {
+      "category_id": "5257",
+      "title": "2. עבודת הרופאים בוועדות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5257",
+      "href": "Default.aspx?CategoryId=5257",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5257"
+    },
+    {
+      "category_id": "5258",
+      "title": "3.  נספח 1 להסכם מיום 27.2.95",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5258",
+      "href": "Default.aspx?CategoryId=5258",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5258"
+    },
+    {
+      "category_id": "5259",
+      "title": "4.   נספח א' למכתבו של הממונה על השכר (בסעיף 3 לעיל): אופן תגמול רופאים בוועדות רפואיות ציבוריות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5259",
+      "href": "Default.aspx?CategoryId=5259",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5259"
+    },
+    {
+      "category_id": "5260",
+      "title": "5. נספח ב' למכתבו של הממונה על השכר",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5260",
+      "href": "Default.aspx?CategoryId=5260",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5260"
+    },
+    {
+      "category_id": "5261",
+      "title": "6.\tנספח ג' למכתבו של הממונה על השכר והסכמי עבודה (סעיף 3 לעיל): הנחיות כלליות לכתיבת חוות דעת רפואית",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5261",
+      "href": "Default.aspx?CategoryId=5261",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5261"
+    },
+    {
+      "category_id": "5263",
+      "title": "1. הגדרות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5263",
+      "href": "Default.aspx?CategoryId=5263",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5263"
+    },
+    {
+      "category_id": "5264",
+      "title": "2.  העברת העובדים מביה\"ח בפרדס כץ למרכז הרפואי ע\"ש שיבא",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5264",
+      "href": "Default.aspx?CategoryId=5264",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5264"
+    },
+    {
+      "category_id": "5265",
+      "title": "3.\tשמירת זכויות העובדים ושמירת זכויות נציגות העובדים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5265",
+      "href": "Default.aspx?CategoryId=5265",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5265"
+    },
+    {
+      "category_id": "5266",
+      "title": "4.  כללי מעבר והשתלבות במרכז הרפואי שיבא",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5266",
+      "href": "Default.aspx?CategoryId=5266",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5266"
+    },
+    {
+      "category_id": "5267",
+      "title": "5. זכות העובדים לפרישה בתנאים מועדפים במשך 18 חודשים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5267",
+      "href": "Default.aspx?CategoryId=5267",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5267"
+    },
+    {
+      "category_id": "5268",
+      "title": "6.  שונות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5268",
+      "href": "Default.aspx?CategoryId=5268",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5268"
+    },
+    {
+      "category_id": "5225",
+      "title": "1.  תוספת מקצועות מיוחדים",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5225",
+      "href": "Default.aspx?CategoryId=5225",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5225"
+    },
+    {
+      "category_id": "5226",
+      "title": "2.    תוספת תפוקה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5226",
+      "href": "Default.aspx?CategoryId=5226",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5226"
+    },
+    {
+      "category_id": "5227",
+      "title": "3.  תוספת בריאות הציבור (סעיף 17 לנספח ההשלמות להסכם 20.6.94)",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5227",
+      "href": "Default.aspx?CategoryId=5227",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5227"
+    },
+    {
+      "category_id": "5228",
+      "title": "4.   תוספת שילוב (סעיף 32 להסכם 15.3.79)",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5228",
+      "href": "Default.aspx?CategoryId=5228",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5228"
+    },
+    {
+      "category_id": "5229",
+      "title": "5.   ייעוץ בין יחידתי (סעיף 41 להסכם 15.3.79)",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5229",
+      "href": "Default.aspx?CategoryId=5229",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5229"
+    },
+    {
+      "category_id": "5234",
+      "title": "6א.\tתוספת פריפריה א' (סעיף 23 להסכם 21.7.91)",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5234",
+      "href": "Default.aspx?CategoryId=5234",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5234"
+    },
+    {
+      "category_id": "5235",
+      "title": "6ב. תוספת למקבלי תוספת פריפריה א'",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5235",
+      "href": "Default.aspx?CategoryId=5235",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5235"
+    },
+    {
+      "category_id": "5231",
+      "title": "7.  תוספת שקלית 2000",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5231",
+      "href": "Default.aspx?CategoryId=5231",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5231"
+    },
+    {
+      "category_id": "5232",
+      "title": "8.\tתוספת לתורנות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5232",
+      "href": "Default.aspx?CategoryId=5232",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5232"
+    },
+    {
+      "category_id": "5233",
+      "title": "9.  תוספת מעונות (סעיף 15 להסכם 15.3.79 וסעיף 10 לנספח ההשלמה להסכם מיום 20.7.94)",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5233",
+      "href": "Default.aspx?CategoryId=5233",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5233"
+    },
+    {
+      "category_id": "5237",
+      "title": "1.  זכאות לתוספת ניהול 22% על פי הסכם 91 (סעיף 27 לעיל)",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5237",
+      "href": "Default.aspx?CategoryId=5237",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5237"
+    },
+    {
+      "category_id": "5238",
+      "title": "2.   זכאות לתוספת ניהול 22%, תוספת מקצועות מיוחדים, חופשת השתלמות והפרשת מעסיק לקרן השתלמות בשיעור 11.5%, על פי הסכם 20.6.94",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=5238",
+      "href": "Default.aspx?CategoryId=5238",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=5238"
+    },
+    {
+      "category_id": "20672",
+      "title": "דווח נוכחות",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=20672",
+      "href": "Default.aspx?CategoryId=20672",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=20672"
+    },
+    {
+      "category_id": "13914",
+      "title": "הסכמים קיבוציים משבר הקורונה",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=13914",
+      "href": "Default.aspx?CategoryId=13914",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=13914"
+    },
+    {
+      "category_id": "20673",
+      "title": "בשנים 2000-2025",
+      "url": "https://www.ima.org.il/CollectiveAgreements/Default.aspx?CategoryId=20673",
+      "href": "Default.aspx?CategoryId=20673",
+      "source": "main_page",
+      "original_url": "https://www.ima.org.il/Default.aspx?CategoryId=20673"
+    },
+    {
+      "category_id": "224",
+      "title": "מוסדות הר\"י",
+      "url": "https://www.ima.org.il/MainSiteNew/ViewCategory.aspx?CategoryId=224",
+      "href": "../MainSiteNew/ViewCategory.aspx?CategoryId=224",
+      "source": "main_page"
+    },
+    {
+      "category_id": "143",
+      "title": "תעריפי דמי חבר",
+      "url": "https://www.ima.org.il/mainsitenew/viewcategory.aspx?categoryid=143",
+      "href": "https://www.ima.org.il/mainsitenew/viewcategory.aspx?categoryid=143",
+      "source": "main_page"
+    },
+    {
+      "category_id": "9335",
+      "title": "אמצעי תשלום דמי חבר",
+      "url": "https://www.ima.org.il/mainsitenew/viewcategory.aspx?categoryid=9335",
+      "href": "https://www.ima.org.il/mainsitenew/viewcategory.aspx?categoryid=9335",
+      "source": "main_page"
+    },
+    {
+      "category_id": "69",
+      "title": "עוד ערוצי התקשרות",
+      "url": "https://www.ima.org.il/MainSiteNew/squarespage.aspx?spid=69",
+      "href": "../MainSiteNew/squarespage.aspx?spid=69",
+      "source": "hebrew_text_match"
+    },
+    {
+      "category_id": "972722152933",
+      "title": "הר\"י בוואצאפ",
+      "url": "https://wa.me/972722152933",
+      "href": "https://wa.me/972722152933",
+      "source": "hebrew_text_match"
+    }
+  ]
+}
